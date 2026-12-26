@@ -7,9 +7,6 @@ old_code/
 .env
 **/.env.local
 
-# Deployment env files (contain secrets)
-deploy/app.env
-
 # Python build / cache artifacts
 *.egg-info/
 **/__pycache__/
@@ -20,3 +17,9 @@ agentic_development_docs/rough_prompts/*
 
 node_modules/*
 node_modules/
+# Research corpus (personal use only) and API keys
+research/data/
+namesmith_api_keys.txt
+# Contains old plaintext credentials on its last pages; never commit
+Domain_name_bot_Agents_project.pdf
+research/findings/
